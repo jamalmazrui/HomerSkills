@@ -1,4 +1,10 @@
-theme: jekyll-theme-cayman
 title: Homer Skills
+description: A Directory of 24 Skills for AI Agents from the Homer Development Kit
+author: Jamal Mazrui
+theme: jekyll-theme-cayman
+markdown: kramdown
+kramdown:
+  input: GFM
+  toc_levels: 2..3
 include:
   - .well-known
