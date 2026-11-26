@@ -1,0 +1,36 @@
+# Homer Skills
+
+> Skills that teach AI agents to build accessible Windows programs, documents, books, databases, installers and spoken tutorials for screen reader users, from the Homer Development Kit. Each follows the Agent Skills standard; download a skill's zip, or read its SKILL.md at its source.
+
+## Skills
+
+- [app-help-guide](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/app-help-guide/SKILL.md): Build a screen-reader-friendly help guide for a product from the publisher's own help pages.
+- [blind-creators](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/blind-creators/SKILL.md): Add, verify or remove a person or work in the Blind Authors, Developers, Presenters or Creators directories.
+- [convention-database](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/convention-database/SKILL.md): Build a DbDo database of any organization's convention or conference from its agenda: sessions, rooms, speakers and sponsors, linked.
+- [convention-walking-guide](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/convention-walking-guide/SKILL.md): Research and write a convention walking guide for blind white cane and guide dog users, organized by the tasks a traveler sets out to do, with a separate organizer worksheet; two 2026 Virginia conventions are its worked examples.
+- [homer-books](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-books/SKILL.md): Build, audit and publish Kindle books with the kit's book tools.
+- [homer-build-release](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-build-release/SKILL.md): Run or troubleshoot build, tidy, push and release, with the checks inside them, and read their logs.
+- [homer-code](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-code/SKILL.md): Write or review code in Camel Type with the kit's shared classes.
+- [homer-convert](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-convert/SKILL.md): Convert between any two types through the kit's one Conversion: documents, tables, media and records such as contact cards and calendars.
+- [homer-db](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-db/SKILL.md): Design or check a SQLite database the way DbDo opens it.
+- [homer-docs](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-docs/SKILL.md): Write or review an app's documents at a ninth-grade reading level.
+- [homer-elevate](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-elevate/SKILL.md): Add or fix F11, Elevate Version, the update check.
+- [homer-gui-test](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-gui-test/SKILL.md): Test a running app the way a screen reader user meets it: uiCheck reads the accessibility tree, recordWalk records what the screen reader said for each step, whoOpens finds a stray open-with prompt's source.
+- [homer-installer](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-installer/SKILL.md): Write or fix an Inno Setup installer and its finish page.
+- [homer-launch-dialog](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-launch-dialog/SKILL.md): Build or check the one dialog, command line and Results box of a launch app such as 2htm or BatCon.
+- [homer-library-source](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-library-source/SKILL.md): Add a book library, such as Apple Books, to bookFido, or a source to any harvester.
+- [homer-migrate](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-migrate/SKILL.md): Bring an existing app onto the kit, or audit one that has drifted.
+- [homer-new-app](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-new-app/SKILL.md): Start a new app from the kit's templates.
+- [homer-page](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-page/SKILL.md): Publish a document as an accessible GitHub Page.
+- [homer-quality](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-quality/SKILL.md): Check any document for accessibility and quality by extCheck's rules and the kit's finishing checks, and say what to fix.
+- [homer-screen-reader](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-screen-reader/SKILL.md): Write or install JAWS scripts and NVDA add-ons.
+- [homer-tutorial](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-tutorial/SKILL.md): Write or check the spoken walkthroughs, where a host works and a screen reader answers.
+- [homer-ui](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-ui/SKILL.md): Design dialogs, menus, keys and speech for screen reader users.
+- [podcast-directory](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/podcast-directory/SKILL.md): Build a screen-reader-friendly directory of a podcast from its RSS feed.
+- [readable-text](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/readable-text/SKILL.md): Edit machine text -- captions, transcripts, OCR output, hard-wrapped or escaped text -- into readable, faithful prose, marking doubt rather than guessing and saying where the words came from.
+
+## Downloads
+
+- [All skills in one zip](skills/HomerSkills.zip)
+- [Discovery index](.well-known/agent-skills/index.json)
+- [The kit's instructions for agents](https://github.com/JamalMazrui/HomerDev/blob/main/AGENTS.md)

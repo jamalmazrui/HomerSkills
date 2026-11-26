@@ -1,0 +1,173 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "app-help-guide",
+      "type": "archive",
+      "description": "Builds a screen-reader-friendly help guide (Markdown plus a matching .htm) for a product, app, service or publication, from the publisher's OWN help pages: probe the estate, write a fenced harvester, gather the pages, build the guide, run the gates. Use this skill whenever the user asks to \"do\" a product for the help guide collection, to gather or re-gather a company's documentation, to judge whether a product has help worth gathering, to clean publisher furniture out of an existing guide, or to decide whether an estate should be refused — even if they only name an app and say \"add this one.",
+      "url": "app-help-guide.tar.gz",
+      "digest": "sha256:33df52ef0814bc0e0cc6673663abc6a9fa93a7ca808d7c47696edd89f2311a16"
+    },
+    {
+      "name": "blind-creators",
+      "type": "archive",
+      "description": "Maintains Jamal Mazrui's four companion reference directories of blind and low-vision creators: BlindAuthors.md, BlindDevelopers.md, BlindPresenters.md, and the consolidated BlindCreators.md (each with a matching .htm). Use this skill whenever the user asks to evaluate, vet, add, update, verify, or remove a person or work in any of these directories; to check whether someone qualifies as a blind author, developer, or presenter; to regenerate the consolidated Blind Creators listing; to audit a directory file for format and link problems; or to bump and package a new release — even if they only forward an email or name an app and ask \"is this person worth listing.",
+      "url": "blind-creators.tar.gz",
+      "digest": "sha256:00666b55af853d250fb29e627f2e6271a1f044da550f8c78a91808512ca5f4be"
+    },
+    {
+      "name": "convention-database",
+      "type": "archive",
+      "description": "Builds a DbDo database of a convention, conference or similar event -- any organization's -- from its published agenda: every session with its date, times and room, every speaker and sponsor, and the programs and products the sessions feature, linked so a screen reader user can go from a session to who presents it and where, or from a speaker to everything they present. Ships an empty Convention.db with the schema and link kinds, and the scripts that turn marked sessions into a calendar file, an accessible schedule page and contact cards. Use this skill whenever the user wants to organize, plan, navigate or share the agenda of a convention, conference, summit, expo, workshop series or annual meeting, or asks for an accessible schedule, personal itinerary or speaker directory of one.",
+      "url": "convention-database.tar.gz",
+      "digest": "sha256:919bc82c488166fa3fa94635be8d237ad91c761039ffb18a5b001ef5fdd1e344"
+    },
+    {
+      "name": "convention-walking-guide",
+      "type": "archive",
+      "description": "Research and write evidence-based convention walking, travel, and hotel orientation guides for blind white cane and guide dog users. Use for national or state conventions, conference venues, floor-plan interpretation, route updates, or attendee navigation instructions, including free mobile orientation tools supported by blind users' experience.",
+      "url": "convention-walking-guide.tar.gz",
+      "digest": "sha256:e12fe4a06894353bfe27fe13d9d9f1b22e3a50b5123afccb56077517693befc9"
+    },
+    {
+      "name": "homer-books",
+      "type": "archive",
+      "description": "Builds, audits and publishes Kindle books with the HomerDev kit's book tools, in a Homer book publishing project: a catalog in configs\\books.inix, each book's sources in its own folder under books, EPUBs and audits in results, and KDP's records in data. Covers the catalog's keys, the build settings, KDP's tables of contents, EPUBCheck, Ace and Kindle Previewer checks, AI and accessibility answers, sending updates with kdpUpdate, and kdpSubmit, which fills missing metadata from KDP's own records before it decides what to submit. Use this skill whenever the user wants to build, check, convert, publish, update or submit a book, ebook, EPUB or Kindle title; asks about KDP, a book's catalog entry, its audit, its AI disclosure or its cover; or starts a new book project, even if they do not name the kit's tools.",
+      "url": "homer-books.tar.gz",
+      "digest": "sha256:632be301b750c7b7898c6c4cba15bf3271cf5c125341b3afb0917b5b0c420d03"
+    },
+    {
+      "name": "homer-build-release",
+      "type": "archive",
+      "description": "Runs and troubleshoots the build, tidy, push and release cycle of a Homer Tools app or of the Homer Development Kit (HomerDev) itself, and reads the logs those steps leave. Use when the user uploads Homer logs (often as temp.zip) and says \"continue\", asks why a build, tidy, push, release or a check inside them failed, asks whether an app is released or which version is latest, or asks what to run next for an app in C:\\_APP_ or C:\\HomerDev.",
+      "url": "homer-build-release.tar.gz",
+      "digest": "sha256:e9c9e57fc61475599a6026eb38ef4b6c78ac840ab8c6f4d7609dfc59619ea8a3"
+    },
+    {
+      "name": "homer-code",
+      "type": "archive",
+      "description": "Writes and reviews code for Homer Tools apps and the Homer Development Kit in Camel Type, Jamal Mazrui's screen-reader-oriented style, in C#, Python, JavaScript, VBScript or JAWS script, using the kit's shared C# classes and Python modules rather than custom code. Use when writing, porting, fixing or reviewing any Homer program, script or build helper, or when asked about Camel Type, Hungarian prefixes, the kit's Log, Say, Lbc, Inix, Web, Paths or KeyMap, or how Homer files are encoded.",
+      "url": "homer-code.tar.gz",
+      "digest": "sha256:c30728dcf9da184d41cb764aafd826f2db844ca4d5835bd55d34e8e7a4fc7768"
+    },
+    {
+      "name": "homer-convert",
+      "type": "archive",
+      "description": "Converts files between any two types the Homer way, through the HomerDev kit's one shared Conversion (Conversion.cs and conversion.py): documents (Word, PDF, EPUB, Markdown, .htm, text, RTF, OpenDocument), tables (Excel, CSV, TSV, .inix, SQLite .db in DbDo's form), audio and video (mp3, mp4, mkv, wav and more, transcripts and spoken documents), and records (contact cards .vcf, calendars .ics, playlists .m3u .pls .xspf, feed lists .opml, subtitles .srt .vtt). Every file made is finished for a screen reader. Use when asked to convert, export or import a file, change a file's format, make the .htm of a .md, add a conversion to an app or to the route table, or work out why a conversion took the way it did.",
+      "url": "homer-convert.tar.gz",
+      "digest": "sha256:3ca96007754d042e585dc1ebae105d6d8d77bc0aad85611e5aead7f984549ec1"
+    },
+    {
+      "name": "homer-db",
+      "type": "archive",
+      "description": "Designs, creates, reviews and checks SQLite .db files the Homer way, as DbDo opens them: plural lower-case table names, an integer key named for the singular, such as book_id, the standard fields added, edited, notes, tags, url, look, prime and marked in their fixed order, DbDo's field types (TEXTLINE, TEXTMEMO, TEXTMARKDOWN, TEXTTIME), the defs, maps and views tables, pick lists, a database's own folder with its .inix settings, reports and scripts, and a checkDb script that reports where a database departs from all of this. Use this skill whenever the user wants to design a database, add or change a table or field, build a Trail template, write SQL or a script against a DbDo database, import data into one, or asks why DbDo does not see or speak something in a .db file -- even if they only say \"a table for my books\".",
+      "url": "homer-db.tar.gz",
+      "digest": "sha256:878cfe2630f2870c78eb6d3936cecdfe9f58baef0fdc114bf9b1017fc4803dc7"
+    },
+    {
+      "name": "homer-docs",
+      "type": "archive",
+      "description": "Writes and reviews the documentation of a Homer Tools app or of the Homer Development Kit: the standard document set (ReadMe, the app's guide, Announce, Developer, History, Hotkeys, License), each Markdown file with its Pandoc .htm, at a ninth-grade reading level, with the Homer heading, list, link and key-naming conventions. Use when writing or revising any Homer document, a History entry, a Hotkeys list, release notes or a ReadMe, or when checking documents before a release.",
+      "url": "homer-docs.tar.gz",
+      "digest": "sha256:bc9c4cd4dec98b452f4ace42904a0d637f25862bb2f304b99a4fa47b7726d485"
+    },
+    {
+      "name": "homer-elevate",
+      "type": "archive",
+      "description": "Adds or fixes the Elevate Version feature of a Homer Tools app: F11 checks GitHub for a newer release and offers to fetch and run its installer, from the Help menu of a multiple-document (MDI) app or from the Help box of a single-dialog app, in C# or Python, through the kit's Elevate class. Use when an app needs an update check, when F11 or \"Elevate Version\" misbehaves, or when the Help box or Help menu should report the version.",
+      "url": "homer-elevate.tar.gz",
+      "digest": "sha256:c23824db31518044668cb9d14f7a0ccf5d7df65ba664d205c50818dd765f9333"
+    },
+    {
+      "name": "homer-gui-test",
+      "type": "archive",
+      "description": "Drives a running Homer app through Windows UI Automation to test its accessibility and to confirm its tutorials: uiCheck presses keys and reads the accessibility tree back; recordWalk presses a walk's keys while JAWS or NVDA runs, records and transcribes what the screen reader said, and sets it beside what the walk expected, what has focus and what the app logged, with an optional Axe.Windows scan after each step; whoOpens names the program behind a stray \"Select an app to open this file\" prompt. Use when asked to test an app with a screen reader, check that a dialog or key says what it should, confirm a tutorial's Hear lines, find unnamed or unreachable controls, or record a session for a tutorial. Not for checking a document file (use homer-quality) or writing a tutorial script (use homer-tutorial, which these runs confirm).",
+      "url": "homer-gui-test.tar.gz",
+      "digest": "sha256:0eebf63bcf74c42f2d248657297dd80b67a00092d686150612834f344d827ec4"
+    },
+    {
+      "name": "homer-installer",
+      "type": "archive",
+      "description": "Writes and fixes the Inno Setup installer of a Homer Tools app: the kit's template and shared HomerComponents.iss, machine-wide installation, which optional components to offer, the finish page's checkbox wording, defaults, grouping and order, the JAWS and NVDA boxes, the Results box, and component logging. Use when creating or changing a _APP__setup.iss, when a finish-page box is worded, marked or ordered wrongly, when a component is detected wrongly or reinstalled needlessly, or when an install script misbehaves.",
+      "url": "homer-installer.tar.gz",
+      "digest": "sha256:dd49812d9d781291f1e01a3bf778f2349e0caf9c1a6b4e42320d68d169703341"
+    },
+    {
+      "name": "homer-launch-dialog",
+      "type": "archive",
+      "description": "Builds and reviews the dialog and command line of a Homer launch app: an app that takes source paths and settings, runs a process, and writes results to an output directory (2htm, BatCon, extCheck, HomerScribe, urlCheck, urlFido): its bands, keys, Force replacements, progress window -- spoken percentage and time left, only while the app is in front, and in braille -- and Results box. Use when making a new launch app, changing one's dialog, switches, progress, Results box or logging, or checking that one still follows the pattern.",
+      "url": "homer-launch-dialog.tar.gz",
+      "digest": "sha256:dc1026ea6aa03d1e3a8a9628a2c5a6616fe30705724a7d4b55658ed6a55ea243"
+    },
+    {
+      "name": "homer-library-source",
+      "type": "archive",
+      "description": "Adds a new book library to bookFido -- Apple Books, Libby, Everand, Hoopla, a public library's catalog -- or a new source to any Homer harvester, the way bookFido's five were added: research where the library lives and how a Windows program can reach it, prove each finding on a real sample, choose the kind of source (a signed-in browser page, an exported or copied file, an API), then build every touch point the existing libraries have, from the opening dialog's check box to the documents, the spreadsheet sheet, the state snapshot, the cross-library twins and DbDo's BookTrail. Use this skill whenever the user asks to add a library, a reading service or a store to bookFido, to catalog books from somewhere new, or to harvest a site or file into a catalog the way bookFido does.",
+      "url": "homer-library-source.tar.gz",
+      "digest": "sha256:caff71fef96bc9097362a8f1c0d46b23b6369a441dbe9bfbf4434b46c74d027e"
+    },
+    {
+      "name": "homer-migrate",
+      "type": "archive",
+      "description": "Brings an existing Windows app onto the Homer Development Kit, or audits a Homer app that has drifted from it: the build script's kit contract, the folder layout, the file lists, the installer, the acceptance checks, the version, Elevate and the documents, one app at a time, delivering only the files that change. Use when asked to migrate, convert, port or modernize an app to HomerDev, to audit an app against the kit, or to find out why an app that once built no longer builds after a kit change.",
+      "url": "homer-migrate.tar.gz",
+      "digest": "sha256:a88ec576ce5cafb68fbd0a73901dc045d9f3d87d97c73e37f4f60b3d80ae3d87"
+    },
+    {
+      "name": "homer-new-app",
+      "type": "archive",
+      "description": "Starts a new Homer Tools app with the Homer Development Kit: runs newHomerApp for a C# or Python project, chooses the app's shape (a single tool with a command line and a dialog, a multiple-document app, or an NVDA add-on), fills in the starter files -- source, installer, lists, acceptance checks and documents -- and takes it through its first build, repository and release -- or, when the need is records rather than a program, makes it a DbDo database like JobTrail. Use when asked to create, scaffold or begin a new Homer app, tool or program, or to turn an idea into a working Homer project.",
+      "url": "homer-new-app.tar.gz",
+      "digest": "sha256:c59523915aa5ddcf1bd5270927b022003853b719af9786c16130a808b1f6dbb5"
+    },
+    {
+      "name": "homer-page",
+      "type": "archive",
+      "description": "Publishes a Homer project's document as a GitHub Page that meets WCAG 2.2 AA and the Homer conventions, with the kit's post script: front matter, one h1, heading ids that work in both Pandoc and GitHub's kramdown, an accessible layout and stylesheet, a logo, a hero image with alt text, favicons, the gh-pages branch for an app or the main branch for a page-only project, and a check of GitHub's build. Use this skill whenever the user wants to post, publish, host or update a GitHub Page, a github.io site or a web version of a guide, directory or help document; asks to add an image, logo or favicon to such a page; or asks whether a published page is accessible, even if they only say \"postPage\", \"post it\" or \"put it online\". Use it too when writing or changing the entries of a directory page (a lesson, presentation or episode, its description, links, fields, length or statistics).",
+      "url": "homer-page.tar.gz",
+      "digest": "sha256:e710dfd0c96e40776750b36d496ef87a10b02b663e62bce3c74289fd5da3aaef"
+    },
+    {
+      "name": "homer-quality",
+      "type": "archive",
+      "description": "Checks a document for accessibility and quality the Homer way, and says what to fix: Word, Excel, PowerPoint, Markdown, web pages, EPUB and PDF, by the rules extCheck reports, the HomerDev kit's finishing checks (title, author, language, headings, picture descriptions, table headers, workbook header names, tagged PDF) and WCAG 2.2 AA. Use when the user asks whether a file is accessible, wants a document, book, spreadsheet, slide deck or PDF checked or audited, asks why a screen reader reads a file badly, or wants a file a Homer app made verified before sending it. Not for an app's own documents (use homer-docs) or a Kindle book's full audit (use homer-books).",
+      "url": "homer-quality.tar.gz",
+      "digest": "sha256:0d6c826fdcba9e476cee747547e4bab75babe22b58a394bd686073b6ff1f7e1f"
+    },
+    {
+      "name": "homer-screen-reader",
+      "type": "archive",
+      "description": "Writes, installs and troubleshoots screen reader scripting for Homer Tools apps: JAWS scripts (.jss, .jsh, .jkm, .jsd) and NVDA add-ons (global plugins and app modules), with the same commands and keys on both readers, direct speech through the kit's Say, packaging as _APP__JAWS.zip and _APP_.nvda-addon, and installation for every JAWS version and NVDA. Use when adding or fixing JAWS scripts or an NVDA add-on, choosing a reader key, making a command work under both readers, or diagnosing why scripts do not load, compile or answer.",
+      "url": "homer-screen-reader.tar.gz",
+      "digest": "sha256:e71308bbc34a6e6eddc03469cf53ab3756cf515fdadddda5f66a95fa3bdb59fd"
+    },
+    {
+      "name": "homer-tutorial",
+      "type": "archive",
+      "description": "Writes, checks and builds the spoken walkthroughs of a Homer Tools app -- Tutorial_NN_*.inix scripts where a narrator works and a screen reader answers. Use when asked to write a tutorial, walk, or walkthrough for a Homer app, to simulate what a screen reader says, to add a Hear line, or to check tutorial scripts before building their audio. Names no screen reader in the scripts.",
+      "url": "homer-tutorial.tar.gz",
+      "digest": "sha256:98bef5f766c692b02502f17c42124a2abde0e0da49e387f82dd464806f3c8450"
+    },
+    {
+      "name": "homer-ui",
+      "type": "archive",
+      "description": "Designs and reviews the user interface of a Homer Tools app for screen reader users: Lbc dialogs and their focus order, labels, accessible names and access letters, menus and trigger letters, hotkeys and key names, function-key families, speech through JAWS and NVDA, and the choice between a single dialog, a command line and a multiple-document (MDI) app. Use when building or changing a dialog, menu or key binding, choosing a hotkey, deciding what the app should speak, or reviewing a Homer app's interface for accessibility.",
+      "url": "homer-ui.tar.gz",
+      "digest": "sha256:41cc6efe16ca21dee8807326679481518f1099555b99857501f493158906770a"
+    },
+    {
+      "name": "podcast-directory",
+      "type": "archive",
+      "description": "Builds a screen-reader-friendly, single-page directory (Markdown plus a matching .htm) of a podcast from its public RSS feed: every episode listed with its date, length, and summary, and a title link that plays the audio directly. Use this skill whenever the user wants to catalog, index, archive, or make an accessible directory or guide of a podcast or set of podcasts; harvest a show's episodes into a file; turn a podcast feed or Apple Podcasts link into a browsable list; or add a show to a PodcastDirectories-style collection, even if they do not say the word \"directory.",
+      "url": "podcast-directory.tar.gz",
+      "digest": "sha256:444af4bb82b14c0cb3b3be82c1f37364ab96d4abd36b114aa5811b55148973b5"
+    },
+    {
+      "name": "readable-text",
+      "type": "archive",
+      "description": "Edit machine-formatted or mechanically extracted text into readable, faithful human prose. Use for raw captions, transcripts, OCR output, hard-wrapped text, JSON/XML text records, escaped strings, and text exports when the user asks to clean up, reflow, or improve readability. Preserve source coverage and uncertainty; do not substitute a summary or invent missing content.",
+      "url": "readable-text.tar.gz",
+      "digest": "sha256:f3cbaafad47ac3b897d3c53326665cd1d52389c4b68a24dc3921683d98fef4d4"
+    }
+  ]
+}
