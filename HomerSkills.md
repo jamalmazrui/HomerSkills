@@ -264,7 +264,7 @@ Build a screen-reader-friendly help guide for a product from the publisher's own
 
 **Contents:** SKILL.md, 3 reference notes, and 11 scripts
 
-**Download size:** 187 KB
+**Download size:** 208 KB
 
 ### [convention-walking-guide][zip-convention-walking-guide] {#convention-walking-guide}
 
