@@ -90,7 +90,7 @@
       "type": "archive",
       "description": "Writes and fixes the Inno Setup installer of a Homer Tools app: the kit's template and shared HomerComponents.iss, machine-wide installation, which optional components to offer, the finish page's checkbox wording, defaults, grouping and order, the JAWS and NVDA boxes, the Results box, and component logging. Use when creating or changing a _APP__setup.iss, when a finish-page box is worded, marked or ordered wrongly, when a component is detected wrongly or reinstalled needlessly, or when an install script misbehaves.",
       "url": "homer-installer.tar.gz",
-      "digest": "sha256:dd49812d9d781291f1e01a3bf778f2349e0caf9c1a6b4e42320d68d169703341"
+      "digest": "sha256:2a4efc823e8fb49a5f5ab372fe9503042e971419cd16cd56e576bbb6b21fca32"
     },
     {
       "name": "homer-launch-dialog",
