@@ -186,7 +186,7 @@ Design dialogs, menus, keys and speech for screen reader users.
 
 **Contents:** SKILL.md and 2 reference notes
 
-**Download size:** 14 KB
+**Download size:** 15 KB
 
 ## Data and Directories (6) {#g-data-and-directories}
 

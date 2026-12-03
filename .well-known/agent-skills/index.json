@@ -153,7 +153,7 @@
       "type": "archive",
       "description": "Designs and reviews the user interface of a Homer Tools app for screen reader users: Lbc dialogs and their focus order, labels, accessible names and access letters, menus and trigger letters, hotkeys and key names, function-key families, speech through JAWS and NVDA, and the choice between a single dialog, a command line and a multiple-document (MDI) app. Use when building or changing a dialog, menu or key binding, choosing a hotkey, deciding what the app should speak, or reviewing a Homer app's interface for accessibility.",
       "url": "homer-ui.tar.gz",
-      "digest": "sha256:ca5743f05c67f7bbbde802254fe394bed64b5df13d186b2321721ccf57012aaf"
+      "digest": "sha256:76df3c9fba0bed6f96e999aa0d969124b2c926b89b759ddcdbaed11b6f8b9f1f"
     },
     {
       "name": "podcast-directory",
