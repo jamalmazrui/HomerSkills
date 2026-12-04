@@ -6,7 +6,7 @@
       "type": "archive",
       "description": "Builds a screen-reader-friendly help guide (Markdown plus a matching .htm) for a product, app, service or publication, from the publisher's OWN help pages: probe the estate, write a fenced harvester, gather the pages, build the guide, run the gates. Use this skill whenever the user asks to \"do\" a product for the help guide collection, to gather or re-gather a company's documentation, to judge whether a product has help worth gathering, to clean publisher furniture out of an existing guide, or to decide whether an estate should be refused — even if they only name an app and say \"add this one.",
       "url": "app-help-guide.tar.gz",
-      "digest": "sha256:0545f8255c2f620a3aa317fde0d36ffe2c61f4cba3dcd6a63cb17f7290beaba3"
+      "digest": "sha256:409c95ac3d14fae8bea3994575dbaa39d9b10ddefd6453af17ca1c759d67090b"
     },
     {
       "name": "blind-creators",
@@ -90,7 +90,7 @@
       "type": "archive",
       "description": "Writes and fixes the Inno Setup installer of a Homer Tools app: the kit's template and shared HomerComponents.iss, machine-wide installation, which optional components to offer, the finish page's checkbox wording, defaults, grouping and order, the JAWS and NVDA boxes, the Results box, and component logging. Use when creating or changing a _APP__setup.iss, when a finish-page box is worded, marked or ordered wrongly, when a component is detected wrongly or reinstalled needlessly, or when an install script misbehaves.",
       "url": "homer-installer.tar.gz",
-      "digest": "sha256:2a4efc823e8fb49a5f5ab372fe9503042e971419cd16cd56e576bbb6b21fca32"
+      "digest": "sha256:930b631b7e39c7fc05dc4575d8f39e3cd80868e3e8e41679f32cbcd9e6a31261"
     },
     {
       "name": "homer-launch-dialog",
