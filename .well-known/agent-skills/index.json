@@ -6,7 +6,7 @@
       "type": "archive",
       "description": "Builds a screen-reader-friendly help guide (Markdown plus a matching .htm) for a product, app, service or publication, from the publisher's OWN help pages: probe the estate, write a fenced harvester, gather the pages, build the guide, run the gates. Use this skill whenever the user asks to \"do\" a product for the help guide collection, to gather or re-gather a company's documentation, to judge whether a product has help worth gathering, to clean publisher furniture out of an existing guide, or to decide whether an estate should be refused — even if they only name an app and say \"add this one.",
       "url": "app-help-guide.tar.gz",
-      "digest": "sha256:e43a4b1e026df180b72ade3180de8d39c61583817769ab7ea3aea94a64e7d04a"
+      "digest": "sha256:0545f8255c2f620a3aa317fde0d36ffe2c61f4cba3dcd6a63cb17f7290beaba3"
     },
     {
       "name": "blind-creators",
