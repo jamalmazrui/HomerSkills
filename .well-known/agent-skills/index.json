@@ -6,7 +6,7 @@
       "type": "archive",
       "description": "Builds a screen-reader-friendly help guide (Markdown plus a matching .htm) for a product, app, service or publication, from the publisher's OWN help pages: probe the estate, write a fenced harvester, gather the pages, build the guide, run the gates. Use this skill whenever the user asks to \"do\" a product for the help guide collection, to gather or re-gather a company's documentation, to judge whether a product has help worth gathering, to clean publisher furniture out of an existing guide, or to decide whether an estate should be refused — even if they only name an app and say \"add this one.",
       "url": "app-help-guide.tar.gz",
-      "digest": "sha256:28f5200d603535224d7f191a0ec1336311b2c5250139fffd87905aaa9bcac14a"
+      "digest": "sha256:6192934daa7503242eeb2e412f5b29eb333ca99670457831bda5c8f0e6fda18f"
     },
     {
       "name": "blind-creators",
@@ -62,7 +62,7 @@
       "type": "archive",
       "description": "Designs, creates, reviews and checks SQLite .db files the Homer way, as DbDo opens them: plural lower-case table names, an integer key named for the singular, such as book_id, the standard fields added, edited, notes, tags, url, look, prime and marked in their fixed order, DbDo's field types (TEXTLINE, TEXTMEMO, TEXTMARKDOWN, TEXTTIME), the defs, maps and views tables, pick lists, a database's own folder with its .inix settings, reports and scripts, and a checkDb script that reports where a database departs from all of this. Use this skill whenever the user wants to design a database, add or change a table or field, build a Trail template, write SQL or a script against a DbDo database, import data into one, or asks why DbDo does not see or speak something in a .db file -- even if they only say \"a table for my books\".",
       "url": "homer-db.tar.gz",
-      "digest": "sha256:90fe552532d669930f0a6c35ac45e04e5d13392c2ad13f13d7891cc8aede388f"
+      "digest": "sha256:310209b59abc2df0484f2d8db35bf1b904104d7b13e4e4d9b899e8c20896ab43"
     },
     {
       "name": "homer-docs",
