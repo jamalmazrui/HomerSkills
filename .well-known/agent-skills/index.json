@@ -11,9 +11,9 @@
     {
       "name": "blind-creators",
       "type": "archive",
-      "description": "Maintains Jamal Mazrui's four companion reference directories of blind and low-vision creators: BlindAuthors.md, BlindDevelopers.md, BlindPresenters.md, and the consolidated BlindCreators.md (each with a matching .htm). Use this skill whenever the user asks to evaluate, vet, add, update, verify, or remove a person or work in any of these directories; to check whether someone qualifies as a blind author, developer, or presenter; to regenerate the consolidated Blind Creators listing; to audit a directory file for format and link problems; or to bump and package a new release — even if they only forward an email or name an app and ask \"is this person worth listing.",
+      "description": "Maintains Jamal Mazrui's directories of blind and low-vision creators and their works: BlindAuthors, BlindDevelopers, BlindPresenters, the generated BlindCreators, and the work lists BlindApps, BlindBooks and BlindSkills, plus DbDo's BlindCreations.db built from them. Use this skill whenever the user asks to evaluate, vet, add, update, verify, or remove a person or work in any of these directories; to screen a newsletter issue (such as Top Tech Tidbits) or a forwarded email for candidates; to check whether someone qualifies as a blind author, developer, or presenter; to regenerate Blind Creators or BlindCreations.db; to audit a directory file; or to bump and package a new release -- even if they only name an app and ask \"is this person worth listing.",
       "url": "blind-creators.tar.gz",
-      "digest": "sha256:00666b55af853d250fb29e627f2e6271a1f044da550f8c78a91808512ca5f4be"
+      "digest": "sha256:e064cb717e8106dd0323ed2fdb21817b1ebad2591bd675ad5a7331ef631f3003"
     },
     {
       "name": "convention-database",

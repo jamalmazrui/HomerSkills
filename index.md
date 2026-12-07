@@ -63,7 +63,7 @@ Every skill is free under the [MIT license][mit]. This page's own text is availa
 ## By the Numbers {#by-the-numbers}
 
 - 24 skills in 3 groups: Building Apps, 10; Data and Directories, 6; Documents, Books and Media, 8.
-- 124 files in all; 9 of the skills carry scripts that do the work, and 15 carry reference notes to read first.
+- 132 files in all; 9 of the skills carry scripts that do the work, and 15 carry reference notes to read first.
 - The skill with the most files is [app-help-guide](#app-help-guide), with 16; the longest SKILL.md is [homer-tutorial](#homer-tutorial)'s, at 3,335 words.
 - All 24 download as one zip of 1.2 MB.
 
@@ -194,13 +194,13 @@ Databases and one-page directories that gather what is worth finding in one plac
 
 ### [blind-creators][zip-blind-creators] {#blind-creators}
 
-Add, verify or remove a person or work in the Blind Authors, Developers, Presenters or Creators directories.
+Add, verify or remove a person or work in the Blind Authors, Developers, Presenters, Creators, Apps, Books or Skills directories, rebuild BlindCreations.db, or screen a newsletter issue for candidates.
 
 [Source page][src-blind-creators]
 
-**Contents:** SKILL.md, 2 reference notes, and 4 scripts
+**Contents:** SKILL.md, 4 reference notes, and 10 scripts
 
-**Download size:** 21 KB
+**Download size:** 43 KB
 
 ### [convention-database][zip-convention-database] {#convention-database}
 
@@ -339,7 +339,7 @@ Edit machine text -- captions, transcripts, OCR output, hard-wrapped or escaped 
 ## Appendix: Skills by Name {#appendix-skills-by-name}
 
 - [app-help-guide](#app-help-guide): Build a screen-reader-friendly help guide for a product from the publisher's own help pages.
-- [blind-creators](#blind-creators): Add, verify or remove a person or work in the Blind Authors, Developers, Presenters or Creators directories.
+- [blind-creators](#blind-creators): Add, verify or remove a person or work in the Blind Authors, Developers, Presenters, Creators, Apps, Books or Skills directories, rebuild BlindCreations.db, or screen a newsletter issue for candidates.
 - [convention-database](#convention-database): Build a DbDo database of any organization's convention or conference from its agenda: sessions, rooms, speakers and sponsors, linked.
 - [convention-walking-guide](#convention-walking-guide): Research and write a convention walking guide for blind white cane and guide dog users, organized by the tasks a traveler sets out to do, with a separate organizer worksheet; two 2026 Virginia conventions are its worked examples.
 - [homer-books](#homer-books): Build, audit and publish Kindle books with the kit's book tools.

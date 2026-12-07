@@ -5,7 +5,7 @@
 ## Skills
 
 - [app-help-guide](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/app-help-guide/SKILL.md): Build a screen-reader-friendly help guide for a product from the publisher's own help pages.
-- [blind-creators](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/blind-creators/SKILL.md): Add, verify or remove a person or work in the Blind Authors, Developers, Presenters or Creators directories.
+- [blind-creators](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/blind-creators/SKILL.md): Add, verify or remove a person or work in the Blind Authors, Developers, Presenters, Creators, Apps, Books or Skills directories, rebuild BlindCreations.db, or screen a newsletter issue for candidates.
 - [convention-database](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/convention-database/SKILL.md): Build a DbDo database of any organization's convention or conference from its agenda: sessions, rooms, speakers and sponsors, linked.
 - [convention-walking-guide](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/convention-walking-guide/SKILL.md): Research and write a convention walking guide for blind white cane and guide dog users, organized by the tasks a traveler sets out to do, with a separate organizer worksheet; two 2026 Virginia conventions are its worked examples.
 - [homer-books](https://github.com/JamalMazrui/HomerDev/blob/main/.claude/skills/homer-books/SKILL.md): Build, audit and publish Kindle books with the kit's book tools.
