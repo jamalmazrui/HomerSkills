@@ -13,7 +13,7 @@
       "type": "archive",
       "description": "Maintains Jamal Mazrui's directories of blind and low-vision creators and their works: BlindAuthors, BlindDevelopers, BlindPresenters, the generated BlindCreators, and the work lists BlindApps, BlindBooks and BlindSkills, plus DbDo's BlindCreations.db built from them. Use this skill whenever the user asks to evaluate, vet, add, update, verify, or remove a person or work in any of these directories; to screen a newsletter issue (such as Top Tech Tidbits) or a forwarded email for candidates; to check whether someone qualifies as a blind author, developer, or presenter; to regenerate Blind Creators or BlindCreations.db; to audit a directory file; or to bump and package a new release -- even if they only name an app and ask \"is this person worth listing.",
       "url": "blind-creators.tar.gz",
-      "digest": "sha256:e064cb717e8106dd0323ed2fdb21817b1ebad2591bd675ad5a7331ef631f3003"
+      "digest": "sha256:82f9d79cd0022257ce002f5d596cd7e1c8d48085b7f2a27ec7093f8dc3e7646a"
     },
     {
       "name": "convention-database",
@@ -62,7 +62,7 @@
       "type": "archive",
       "description": "Designs, creates, reviews and checks SQLite .db files the Homer way, as DbDo opens them: plural lower-case table names, an integer key named for the singular, such as book_id, the standard fields added, edited, notes, tags, url, look, prime and marked in their fixed order, DbDo's field types (TEXTLINE, TEXTMEMO, TEXTMARKDOWN, TEXTDATE, TEXTTIME, TEXTDATETIME), the defs, maps and views tables, pick lists, a database's own folder with its .inix settings, reports and scripts, and a checkDb script that reports where a database departs from all of this. Use this skill whenever the user wants to design a database, add or change a table or field, build a Trail template, write SQL or a script against a DbDo database, import data into one, or asks why DbDo does not see or speak something in a .db file -- even if they only say \"a table for my books\".",
       "url": "homer-db.tar.gz",
-      "digest": "sha256:c7dfca692ba2de5a567dfa43388d450a15617911e9142f1f2717d6b7ca7f285b"
+      "digest": "sha256:56f3c7012ea7785f61906c1683026fdebead9e26956c9fa939bb29fff50dbe15"
     },
     {
       "name": "homer-docs",
@@ -153,7 +153,7 @@
       "type": "archive",
       "description": "Designs and reviews the user interface of a Homer Tools app for screen reader users: Lbc dialogs and their focus order, labels, accessible names and access letters, menus and trigger letters, hotkeys and key names, function-key families, speech through JAWS and NVDA, and the choice between a single dialog, a command line and a multiple-document (MDI) app. Use when building or changing a dialog, menu or key binding, choosing a hotkey, deciding what the app should speak, or reviewing a Homer app's interface for accessibility.",
       "url": "homer-ui.tar.gz",
-      "digest": "sha256:76df3c9fba0bed6f96e999aa0d969124b2c926b89b759ddcdbaed11b6f8b9f1f"
+      "digest": "sha256:41ac95846f255177d9b851cc8b3fa93e2c39dd923b8828f33bea38c3eae89ce1"
     },
     {
       "name": "podcast-directory",
