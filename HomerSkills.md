@@ -63,8 +63,8 @@ Every skill is free under the [MIT license][mit]. This page's own text is availa
 ## By the Numbers {#by-the-numbers}
 
 - 24 skills in 3 groups: Building Apps, 10; Data and Directories, 6; Documents, Books and Media, 8.
-- 132 files in all; 9 of the skills carry scripts that do the work, and 15 carry reference notes to read first.
-- The skill with the most files is [app-help-guide](#app-help-guide), with 16; the longest SKILL.md is [homer-tutorial](#homer-tutorial)'s, at 3,335 words.
+- 155 files in all; 9 of the skills carry scripts that do the work, and 15 carry reference notes to read first.
+- The skill with the most files is [app-help-guide](#app-help-guide), with 17; the longest SKILL.md is [homer-tutorial](#homer-tutorial)'s, at 3,335 words.
 - All 24 download as one zip of 1.3 MB.
 
 ## Getting the Skills {#getting-the-skills}
@@ -94,9 +94,9 @@ Run or troubleshoot build, tidy, push and release, with the checks inside them, 
 
 [Source page][src-homer-build-release]
 
-**Contents:** SKILL.md, 3 reference notes, and 2 scripts
+**Contents:** SKILL.md, 1 file in agents, 3 reference notes, and 2 scripts
 
-**Download size:** 17 KB
+**Download size:** 18 KB
 
 ### [homer-code][zip-homer-code] {#homer-code}
 
@@ -104,7 +104,7 @@ Write or review code in Camel Type with the kit's shared classes.
 
 [Source page][src-homer-code]
 
-**Contents:** SKILL.md and 10 reference notes
+**Contents:** SKILL.md, 1 file in agents, and 10 reference notes
 
 **Download size:** 36 KB
 
@@ -114,9 +114,9 @@ Add or fix F11, Elevate Version, the update check.
 
 [Source page][src-homer-elevate]
 
-**Contents:** SKILL.md
+**Contents:** SKILL.md and 1 file in agents
 
-**Download size:** 2 KB
+**Download size:** 3 KB
 
 ### [homer-gui-test][zip-homer-gui-test] {#homer-gui-test}
 
@@ -124,9 +124,9 @@ Test a running app the way a screen reader user meets it: uiCheck reads the acce
 
 [Source page][src-homer-gui-test]
 
-**Contents:** SKILL.md
+**Contents:** SKILL.md and 1 file in agents
 
-**Download size:** 4 KB
+**Download size:** 5 KB
 
 ### [homer-installer][zip-homer-installer] {#homer-installer}
 
@@ -134,9 +134,9 @@ Write or fix an Inno Setup installer and its finish page.
 
 [Source page][src-homer-installer]
 
-**Contents:** SKILL.md and 2 reference notes
+**Contents:** SKILL.md, 1 file in agents, and 2 reference notes
 
-**Download size:** 11 KB
+**Download size:** 12 KB
 
 ### [homer-launch-dialog][zip-homer-launch-dialog] {#homer-launch-dialog}
 
@@ -144,7 +144,7 @@ Build or check the one dialog, command line and Results box of a launch app such
 
 [Source page][src-homer-launch-dialog]
 
-**Contents:** SKILL.md and 2 scripts
+**Contents:** SKILL.md, 1 file in agents, and 2 scripts
 
 **Download size:** 5 KB
 
@@ -154,7 +154,7 @@ Bring an existing app onto the kit, or audit one that has drifted.
 
 [Source page][src-homer-migrate]
 
-**Contents:** SKILL.md and 1 reference note
+**Contents:** SKILL.md, 1 file in agents, and 1 reference note
 
 **Download size:** 4 KB
 
@@ -164,9 +164,9 @@ Start a new app from the kit's templates.
 
 [Source page][src-homer-new-app]
 
-**Contents:** SKILL.md
+**Contents:** SKILL.md and 1 file in agents
 
-**Download size:** 3 KB
+**Download size:** 4 KB
 
 ### [homer-screen-reader][zip-homer-screen-reader] {#homer-screen-reader}
 
@@ -174,7 +174,7 @@ Write or install JAWS scripts and NVDA add-ons.
 
 [Source page][src-homer-screen-reader]
 
-**Contents:** SKILL.md and 5 reference notes
+**Contents:** SKILL.md, 1 file in agents, and 5 reference notes
 
 **Download size:** 713 KB
 
@@ -184,7 +184,7 @@ Design dialogs, menus, keys and speech for screen reader users.
 
 [Source page][src-homer-ui]
 
-**Contents:** SKILL.md and 2 reference notes
+**Contents:** SKILL.md, 1 file in agents, and 2 reference notes
 
 **Download size:** 15 KB
 
@@ -198,9 +198,9 @@ Add, verify or remove a person or work in the Blind Authors, Developers, Present
 
 [Source page][src-blind-creators]
 
-**Contents:** SKILL.md, 4 reference notes, and 10 scripts
+**Contents:** SKILL.md, 1 file in agents, 4 reference notes, and 10 scripts
 
-**Download size:** 43 KB
+**Download size:** 44 KB
 
 ### [convention-database][zip-convention-database] {#convention-database}
 
@@ -208,7 +208,7 @@ Build a DbDo database of any organization's convention or conference from its ag
 
 [Source page][src-convention-database]
 
-**Contents:** SKILL.md and 15 templates
+**Contents:** SKILL.md, 1 file in agents, and 15 templates
 
 **Download size:** 25 KB
 
@@ -218,7 +218,7 @@ Design or check a SQLite database the way DbDo opens it.
 
 [Source page][src-homer-db]
 
-**Contents:** SKILL.md, 2 reference notes, and 3 scripts
+**Contents:** SKILL.md, 1 file in agents, 2 reference notes, and 3 scripts
 
 **Download size:** 27 KB
 
@@ -228,9 +228,9 @@ Add a book library, such as Apple Books, to bookFido, or a source to any harvest
 
 [Source page][src-homer-library-source]
 
-**Contents:** SKILL.md
+**Contents:** SKILL.md and 1 file in agents
 
-**Download size:** 3 KB
+**Download size:** 4 KB
 
 ### [homer-page][zip-homer-page] {#homer-page}
 
@@ -238,7 +238,7 @@ Publish a document as an accessible GitHub Page.
 
 [Source page][src-homer-page]
 
-**Contents:** SKILL.md, 3 reference notes, and 2 templates
+**Contents:** SKILL.md, 1 file in agents, 3 reference notes, and 2 templates
 
 **Download size:** 12 KB
 
@@ -248,9 +248,9 @@ Build a screen-reader-friendly directory of a podcast from its RSS feed.
 
 [Source page][src-podcast-directory]
 
-**Contents:** SKILL.md and 4 scripts
+**Contents:** SKILL.md, 1 file in agents, and 4 scripts
 
-**Download size:** 17 KB
+**Download size:** 18 KB
 
 ## Documents, Books and Media (8) {#g-documents-books-and-media}
 
@@ -262,7 +262,7 @@ Build a screen-reader-friendly help guide for a product from the publisher's own
 
 [Source page][src-app-help-guide]
 
-**Contents:** SKILL.md, 3 reference notes, and 12 scripts
+**Contents:** SKILL.md, 1 file in agents, 3 reference notes, and 12 scripts
 
 **Download size:** 255 KB
 
@@ -282,7 +282,7 @@ Build, audit and publish Kindle books with the kit's book tools.
 
 [Source page][src-homer-books]
 
-**Contents:** SKILL.md
+**Contents:** SKILL.md and 1 file in agents
 
 **Download size:** 2 KB
 
@@ -292,9 +292,9 @@ Convert between any two types through the kit's one Conversion: documents, table
 
 [Source page][src-homer-convert]
 
-**Contents:** SKILL.md, 1 reference note, and 2 scripts
+**Contents:** SKILL.md, 1 file in agents, 1 reference note, and 2 scripts
 
-**Download size:** 7 KB
+**Download size:** 8 KB
 
 ### [homer-docs][zip-homer-docs] {#homer-docs}
 
@@ -302,7 +302,7 @@ Write or review an app's documents at a ninth-grade reading level.
 
 [Source page][src-homer-docs]
 
-**Contents:** SKILL.md, 1 reference note, and 2 scripts
+**Contents:** SKILL.md, 1 file in agents, 1 reference note, and 2 scripts
 
 **Download size:** 8 KB
 
@@ -312,7 +312,7 @@ Check any document for accessibility and quality by extCheck's rules and the kit
 
 [Source page][src-homer-quality]
 
-**Contents:** SKILL.md and 2 scripts
+**Contents:** SKILL.md, 1 file in agents, and 2 scripts
 
 **Download size:** 5 KB
 
@@ -322,7 +322,7 @@ Write or check the spoken walkthroughs, where a host works and a screen reader a
 
 [Source page][src-homer-tutorial]
 
-**Contents:** SKILL.md and 1 reference note
+**Contents:** SKILL.md, 1 file in agents, and 1 reference note
 
 **Download size:** 36 KB
 
@@ -332,9 +332,9 @@ Edit machine text -- captions, transcripts, OCR output, hard-wrapped or escaped 
 
 [Source page][src-readable-text]
 
-**Contents:** SKILL.md and 2 reference notes
+**Contents:** SKILL.md, 1 file in agents, and 2 reference notes
 
-**Download size:** 7 KB
+**Download size:** 8 KB
 
 ## Appendix: Skills by Name {#appendix-skills-by-name}
 
