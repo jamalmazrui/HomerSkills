@@ -6,7 +6,7 @@
       "type": "archive",
       "description": "Builds a screen-reader-friendly help guide (Markdown plus a matching .htm) for a product, app, service or publication, from the publisher's OWN help pages: probe the estate, write a fenced harvester, gather the pages, build the guide, run the gates. Use this skill whenever the user asks to “do” a product for the help guide collection, to gather or re-gather a company's documentation, to judge whether a product has help worth gathering, to clean publisher furniture out of an existing guide, or to decide whether an estate should be refused — even if they only name an app and say “add this one.”",
       "url": "app-help-guide.tar.gz",
-      "digest": "sha256:7d9e262db962818a33b9ae864a0fff1304324e5140531121e848e55d570e3442"
+      "digest": "sha256:9ebe198fcd9e358e5cde9753a8f3845da30339bc87f1f2a1f5d9a3a14a0829fa"
     },
     {
       "name": "blind-creators",
@@ -153,7 +153,7 @@
       "type": "archive",
       "description": "Designs and reviews the user interface of a Homer Tools app for screen reader users: Lbc dialogs and their focus order, labels, accessible names and access letters, menus and trigger letters, hotkeys and key names, function-key families, speech through JAWS and NVDA, and the choice between a single dialog, a command line and a multiple-document (MDI) app. Use when building or changing a dialog, menu or key binding, choosing a hotkey, deciding what the app should speak, or reviewing a Homer app's interface for accessibility.",
       "url": "homer-ui.tar.gz",
-      "digest": "sha256:e60074e5ae27cc23da611e214979ad9a16f32844c79464185503baa10124cd40"
+      "digest": "sha256:fe86b24fcb8895e0ac009fc401ff6eeb35ac6bf88beb08395c725f5b9da1611e"
     },
     {
       "name": "podcast-directory",
