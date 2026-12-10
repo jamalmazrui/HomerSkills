@@ -6,7 +6,7 @@
       "type": "archive",
       "description": "Builds a screen-reader-friendly help guide (Markdown plus a matching .htm) for a product, app, service or publication, from the publisher's OWN help pages: probe the estate, write a fenced harvester, gather the pages, build the guide, run the gates. Use this skill whenever the user asks to \"do\" a product for the help guide collection, to gather or re-gather a company's documentation, to judge whether a product has help worth gathering, to clean publisher furniture out of an existing guide, or to decide whether an estate should be refused — even if they only name an app and say \"add this one.",
       "url": "app-help-guide.tar.gz",
-      "digest": "sha256:0d31bec908fe984129d54357325d9450540aa1e76cf6340944a9c9d12da3ebd4"
+      "digest": "sha256:bb9b35ecc9a188d6989f71663710d985d8d497399ed5150ed72fa17b9253cb69"
     },
     {
       "name": "blind-creators",
@@ -62,7 +62,7 @@
       "type": "archive",
       "description": "Designs, creates, reviews and checks SQLite .db files the Homer way, as DbDo opens them: plural lower-case table names, an integer key named for the singular, such as book_id, the standard fields added, edited, notes, tags, url, look, prime and marked in their fixed order, DbDo's field types (TEXTLINE, TEXTMEMO, TEXTMARKDOWN, TEXTDATE, TEXTTIME, TEXTDATETIME), the defs, maps and views tables, pick lists, a database's own folder with its .inix settings, reports and scripts, and a checkDb script that reports where a database departs from all of this. Use this skill whenever the user wants to design a database, add or change a table or field, build a Trail template, write SQL or a script against a DbDo database, import data into one, or asks why DbDo does not see or speak something in a .db file -- even if they only say \"a table for my books\".",
       "url": "homer-db.tar.gz",
-      "digest": "sha256:56f3c7012ea7785f61906c1683026fdebead9e26956c9fa939bb29fff50dbe15"
+      "digest": "sha256:7b8ddd830dd2e5f5cebc2cc2dd0ab895a32b74b0a1e9c49d8caa21ef90d54682"
     },
     {
       "name": "homer-docs",
@@ -83,21 +83,21 @@
       "type": "archive",
       "description": "Drives a running Homer app through Windows UI Automation to test its accessibility and to confirm its tutorials: uiCheck presses keys and reads the accessibility tree back; recordWalk presses a walk's keys while JAWS or NVDA runs, records and transcribes what the screen reader said, and sets it beside what the walk expected, what has focus and what the app logged, with an optional Axe.Windows scan after each step; whoOpens names the program behind a stray \"Select an app to open this file\" prompt. Use when asked to test an app with a screen reader, check that a dialog or key says what it should, confirm a tutorial's Hear lines, find unnamed or unreachable controls, or record a session for a tutorial. Not for checking a document file (use homer-quality) or writing a tutorial script (use homer-tutorial, which these runs confirm).",
       "url": "homer-gui-test.tar.gz",
-      "digest": "sha256:0eebf63bcf74c42f2d248657297dd80b67a00092d686150612834f344d827ec4"
+      "digest": "sha256:bd4f0ab2e3c266a6da2f954148f252ab186b48e0f485694561c008c46898d3ab"
     },
     {
       "name": "homer-installer",
       "type": "archive",
       "description": "Writes and fixes the Inno Setup installer of a Homer Tools app: the kit's template and shared HomerComponents.iss, machine-wide installation, which optional components to offer, the finish page's checkbox wording, defaults, grouping and order, the JAWS and NVDA boxes, the Results box, and component logging. Use when creating or changing a _APP__setup.iss, when a finish-page box is worded, marked or ordered wrongly, when a component is detected wrongly or reinstalled needlessly, or when an install script misbehaves.",
       "url": "homer-installer.tar.gz",
-      "digest": "sha256:8b96a911cac60f5ffaa657b61b07fd16a3c754ae83a57cd2eaa52c3804411600"
+      "digest": "sha256:723bc05fea1a6e858ded990b2bcc75f4e0663cbbc097f3b526a06e68b63d710e"
     },
     {
       "name": "homer-launch-dialog",
       "type": "archive",
       "description": "Builds and reviews the dialog and command line of a Homer launch app: an app that takes source paths and settings, runs a process, and writes results to an output directory (2htm, BatCon, extCheck, HomerScribe, urlCheck, urlFido): its bands, keys, Force replacements, progress window -- spoken percentage and time left, only while the app is in front, and in braille -- and Results box. Use when making a new launch app, changing one's dialog, switches, progress, Results box or logging, or checking that one still follows the pattern.",
       "url": "homer-launch-dialog.tar.gz",
-      "digest": "sha256:dc1026ea6aa03d1e3a8a9628a2c5a6616fe30705724a7d4b55658ed6a55ea243"
+      "digest": "sha256:303a9429ccb46dd4235bf4d7e7387e0724d9a7db98762674af47e77a2120d505"
     },
     {
       "name": "homer-library-source",
@@ -132,7 +132,7 @@
       "type": "archive",
       "description": "Checks a document for accessibility and quality the Homer way, and says what to fix: Word, Excel, PowerPoint, Markdown, web pages, EPUB and PDF, by the rules extCheck reports, the HomerDev kit's finishing checks (title, author, language, headings, picture descriptions, table headers, workbook header names, tagged PDF) and WCAG 2.2 AA. Use when the user asks whether a file is accessible, wants a document, book, spreadsheet, slide deck or PDF checked or audited, asks why a screen reader reads a file badly, or wants a file a Homer app made verified before sending it. Not for an app's own documents (use homer-docs) or a Kindle book's full audit (use homer-books).",
       "url": "homer-quality.tar.gz",
-      "digest": "sha256:0d6c826fdcba9e476cee747547e4bab75babe22b58a394bd686073b6ff1f7e1f"
+      "digest": "sha256:de2f8ef0e237d285b6c1f5d2cbce1a1816de3bef87956dae3be5744830a3ea23"
     },
     {
       "name": "homer-screen-reader",
@@ -160,7 +160,7 @@
       "type": "archive",
       "description": "Builds a screen-reader-friendly, single-page directory (Markdown plus a matching .htm) of a podcast from its public RSS feed: every episode listed with its date, length, and summary, and a title link that plays the audio directly. Use this skill whenever the user wants to catalog, index, archive, or make an accessible directory or guide of a podcast or set of podcasts; harvest a show's episodes into a file; turn a podcast feed or Apple Podcasts link into a browsable list; or add a show to a PodcastDirectories-style collection, even if they do not say the word \"directory.",
       "url": "podcast-directory.tar.gz",
-      "digest": "sha256:444af4bb82b14c0cb3b3be82c1f37364ab96d4abd36b114aa5811b55148973b5"
+      "digest": "sha256:43ed8f0d7255495d29e4db3931e182b25e05d54e212a8ec50f9912e66b08de15"
     },
     {
       "name": "readable-text",
