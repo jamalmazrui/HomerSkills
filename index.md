@@ -186,7 +186,7 @@ Design dialogs, menus, keys and speech for screen reader users.
 
 **Contents:** SKILL.md, 1 file in agents, and 2 reference notes
 
-**Download size:** 15 KB
+**Download size:** 16 KB
 
 ## Data and Directories (6) {#g-data-and-directories}
 
@@ -264,7 +264,7 @@ Build a screen-reader-friendly help guide for a product from the publisher's own
 
 **Contents:** SKILL.md, 1 file in agents, 3 reference notes, and 12 scripts
 
-**Download size:** 259 KB
+**Download size:** 263 KB
 
 ### [convention-walking-guide][zip-convention-walking-guide] {#convention-walking-guide}
 
