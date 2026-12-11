@@ -6,14 +6,14 @@
       "type": "archive",
       "description": "Builds a screen-reader-friendly help guide (Markdown plus a matching .htm) for a product, app, service or publication, from the publisher's OWN help pages: probe the estate, write a fenced harvester, gather the pages, build the guide, run the gates. Use this skill whenever the user asks to “do” a product for the help guide collection, to gather or re-gather a company's documentation, to judge whether a product has help worth gathering, to clean publisher furniture out of an existing guide, or to decide whether an estate should be refused — even if they only name an app and say “add this one.”",
       "url": "app-help-guide.tar.gz",
-      "digest": "sha256:569b0d861a024d37d33d07ee1e7c8a2e296f5238fca3dca688d1e16d3461ae41"
+      "digest": "sha256:fa224abaa91831f94164b6383a1a0b023892ed454ac0a26c691d6b07ab96bc75"
     },
     {
       "name": "blind-creators",
       "type": "archive",
       "description": "Maintains Jamal Mazrui's directories of blind and low-vision creators and their works: BlindAuthors, BlindDevelopers, BlindPresenters, the generated BlindCreators, and the work lists BlindApps, BlindBooks and BlindSkills, plus DbDo's BlindCreations.db built from them. Use this skill whenever the user asks to evaluate, vet, add, update, verify, or remove a person or work in any of these directories; to screen a newsletter issue (such as Top Tech Tidbits) or a forwarded email for candidates; to check whether someone qualifies as a blind author, developer, or presenter; to regenerate Blind Creators or BlindCreations.db; to audit a directory file; or to bump and package a new release -- even if they only name an app and ask “is this person worth listing.”",
       "url": "blind-creators.tar.gz",
-      "digest": "sha256:eae1078dc3acfe08cb1006a3e5cb20f4cca473037947c8c9093b220f53fc1bd7"
+      "digest": "sha256:c408f33e5b503b6b56a7ea3a7aa5e207d06acc8136c985ae392e0c3b64a763f6"
     },
     {
       "name": "convention-database",
@@ -146,7 +146,7 @@
       "type": "archive",
       "description": "Writes, checks and builds the spoken walkthroughs of a Homer Tools app -- Tutorial_NN_*.inix scripts where a narrator works and a screen reader answers. Use when asked to write a tutorial, walk, or walkthrough for a Homer app, to simulate what a screen reader says, to add a Hear line, or to check tutorial scripts before building their audio. Names no screen reader in the scripts.",
       "url": "homer-tutorial.tar.gz",
-      "digest": "sha256:6e1560d68a76d2bf77816db3f41309a585fcec70243da24aa9956262b900fce7"
+      "digest": "sha256:d1f471564fe2caed723dfc3995966a1a867b720dd8b71ac7c06ca9f9537f68bf"
     },
     {
       "name": "homer-ui",
