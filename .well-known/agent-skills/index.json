@@ -6,14 +6,14 @@
       "type": "archive",
       "description": "Builds a screen-reader-friendly help guide (Markdown plus a matching .htm) for a product, app, service or publication, from the publisher's OWN help pages: probe the estate, write a fenced harvester, gather the pages, build the guide, run the gates. Use this skill whenever the user asks to “do” a product for the help guide collection, to gather or re-gather a company's documentation, to judge whether a product has help worth gathering, to clean publisher furniture out of an existing guide, or to decide whether an estate should be refused — even if they only name an app and say “add this one.”",
       "url": "app-help-guide.tar.gz",
-      "digest": "sha256:2f6b76844357ad935629f09814097dea7d576c25a03e996678e4fa19f0940678"
+      "digest": "sha256:8639e10e2b05cda685373a3a31883ed52baaf3de3a5a283fe512942d32664ab5"
     },
     {
       "name": "blind-creators",
       "type": "archive",
       "description": "Maintains Jamal Mazrui's directories of blind and low-vision creators and their works: BlindAuthors, BlindDevelopers, BlindPresenters, the generated BlindCreators, and the work lists BlindApps, BlindBooks and BlindSkills, plus DbDo's BlindCreations.db built from them. Use this skill whenever the user asks to evaluate, vet, add, update, verify, or remove a person or work in any of these directories; to screen a newsletter issue (such as Top Tech Tidbits) or a forwarded email for candidates; to check whether someone qualifies as a blind author, developer, or presenter; to regenerate Blind Creators or BlindCreations.db; to audit a directory file; or to bump and package a new release -- even if they only name an app and ask “is this person worth listing.”",
       "url": "blind-creators.tar.gz",
-      "digest": "sha256:e965f24d8aa3f290727dcd34c29f3c1676efea73a03bff4486219b87dbe6c36c"
+      "digest": "sha256:bb53777a6d82e26cceff83d62f25c6d920608757520f95ea29216908807c3cd1"
     },
     {
       "name": "convention-database",
