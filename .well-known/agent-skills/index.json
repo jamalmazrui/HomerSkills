@@ -55,7 +55,7 @@
       "type": "archive",
       "description": "Converts files between any two types the Homer way, through the HomerDev kit's one shared Conversion (Conversion.cs and conversion.py): documents (Word, PDF, EPUB, Markdown, .htm, text, RTF, OpenDocument), tables (Excel, CSV, TSV, .inix, SQLite .db in DbDo's form), audio and video (mp3, mp4, mkv, wav and more, transcripts and spoken documents), and records (contact cards .vcf, calendars .ics, playlists .m3u .pls .xspf, feed lists .opml, subtitles .srt .vtt). Every file made is finished for a screen reader. Use when asked to convert, export or import a file, change a file's format, make the .htm of a .md, add a conversion to an app or to the route table, or work out why a conversion took the way it did.",
       "url": "homer-convert.tar.gz",
-      "digest": "sha256:b9ac9ee11dd3f6044148836383866d192c63e80fbfbc5b2e0de67e0dcc5cce93"
+      "digest": "sha256:1203b47e5bc20e78b22d99a4658670a52a4337423ee26e101c23c39d18282b00"
     },
     {
       "name": "homer-db",
@@ -83,7 +83,7 @@
       "type": "archive",
       "description": "Drives a running Homer app through Windows UI Automation to test its accessibility and to confirm its tutorials: uiCheck presses keys and reads the accessibility tree back; recordWalk presses a walk's keys while JAWS or NVDA runs, records and transcribes what the screen reader said, and sets it beside what the walk expected, what has focus and what the app logged, with an optional Axe.Windows scan after each step; whoOpens names the program behind a stray “Select an app to open this file” prompt. Use when asked to test an app with a screen reader, check that a dialog or key says what it should, confirm a tutorial's Hear lines, find unnamed or unreachable controls, or record a session for a tutorial. Not for checking a document file (use homer-quality) or writing a tutorial script (use homer-tutorial, which these runs confirm).",
       "url": "homer-gui-test.tar.gz",
-      "digest": "sha256:5dc84fd1c84ab06a64e9fb9d0936f586413c61372e01e7eea8b000270fa88f5f"
+      "digest": "sha256:0dcedf59b40465fd84d9d1588034d4eb782c5abc39ac5eed138f83baaa3a2a2f"
     },
     {
       "name": "homer-installer",
