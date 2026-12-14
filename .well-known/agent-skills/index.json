@@ -55,7 +55,7 @@
       "type": "archive",
       "description": "Converts files between any two types the Homer way, through the HomerDev kit's one shared Conversion (Conversion.cs and conversion.py): documents (Word, PDF, EPUB, Markdown, .htm, text, RTF, OpenDocument), tables (Excel, CSV, TSV, .inix, SQLite .db in DbDo's form), audio and video (mp3, mp4, mkv, wav and more, transcripts and spoken documents), and records (contact cards .vcf, calendars .ics, playlists .m3u .pls .xspf, feed lists .opml, subtitles .srt .vtt). Every file made is finished for a screen reader. Use when asked to convert, export or import a file, change a file's format, make the .htm of a .md, add a conversion to an app or to the route table, or work out why a conversion took the way it did.",
       "url": "homer-convert.tar.gz",
-      "digest": "sha256:1203b47e5bc20e78b22d99a4658670a52a4337423ee26e101c23c39d18282b00"
+      "digest": "sha256:e37ca210da8fb85f5a785d8865252f322c50697d12cff866eb95cba8f1d9a960"
     },
     {
       "name": "homer-db",
@@ -69,7 +69,7 @@
       "type": "archive",
       "description": "Writes and reviews the documentation of a Homer Tools app or of the Homer Development Kit: the standard document set (ReadMe, the app's guide, Announce, Developer, History, Hotkeys, License), each Markdown file with its Pandoc .htm, at a ninth-grade reading level, with the Homer heading, list, link and key-naming conventions. Use when writing or revising any Homer document, a History entry, a Hotkeys list, release notes or a ReadMe, or when checking documents before a release.",
       "url": "homer-docs.tar.gz",
-      "digest": "sha256:c221e611f53fce36f6dea351ef4500877cbc95a5fe2f1aed275cc745dd9769a2"
+      "digest": "sha256:9a273e4e496fd9e603e02c956cf70fa7e83472991372349ef9ea67e0579ca4d7"
     },
     {
       "name": "homer-elevate",
@@ -153,7 +153,7 @@
       "type": "archive",
       "description": "Designs and reviews the user interface of a Homer Tools app for screen reader users: Lbc dialogs and their focus order, labels, accessible names and access letters, menus and trigger letters, hotkeys and key names, function-key families, speech through JAWS and NVDA, and the choice between a single dialog, a command line and a multiple-document (MDI) app. Use when building or changing a dialog, menu or key binding, choosing a hotkey, deciding what the app should speak, or reviewing a Homer app's interface for accessibility.",
       "url": "homer-ui.tar.gz",
-      "digest": "sha256:b43cb3b201a5c8cc39ed04c1b551b99f9533c66d44e2e368c4505096f7138807"
+      "digest": "sha256:2d9d08c1334f3a137c75334e212b8d7773e08f5bdb1542cc5ead3af01b40b74f"
     },
     {
       "name": "podcast-directory",
