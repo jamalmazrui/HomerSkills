@@ -176,7 +176,7 @@ Write or install JAWS scripts and NVDA add-ons.
 
 **Contents:** SKILL.md, 1 file in agents, and 5 reference notes
 
-**Download size:** 713 KB
+**Download size:** 714 KB
 
 ### [homer-ui][zip-homer-ui] {#homer-ui}
 

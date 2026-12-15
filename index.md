@@ -92,7 +92,7 @@ Making, testing, installing and releasing Windows programs for keyboard and scre
 
 Run or troubleshoot build, tidy, push and release, with the checks inside them, and read their logs.
 
-[Source page][src-homer-build-release]
+[Source page][src-homer-build-release]{: aria-label="Source page for homer-build-release"}
 
 **Contents:** SKILL.md, 1 file in agents, 3 reference notes, and 2 scripts
 
@@ -102,7 +102,7 @@ Run or troubleshoot build, tidy, push and release, with the checks inside them, 
 
 Write or review code in Camel Type with the kit's shared classes.
 
-[Source page][src-homer-code]
+[Source page][src-homer-code]{: aria-label="Source page for homer-code"}
 
 **Contents:** SKILL.md, 1 file in agents, and 10 reference notes
 
@@ -112,7 +112,7 @@ Write or review code in Camel Type with the kit's shared classes.
 
 Add or fix F11, Elevate Version, the update check.
 
-[Source page][src-homer-elevate]
+[Source page][src-homer-elevate]{: aria-label="Source page for homer-elevate"}
 
 **Contents:** SKILL.md and 1 file in agents
 
@@ -122,7 +122,7 @@ Add or fix F11, Elevate Version, the update check.
 
 Test a running app the way a screen reader user meets it: uiCheck reads the accessibility tree, recordWalk records what the screen reader said for each step, whoOpens finds a stray open-with prompt's source.
 
-[Source page][src-homer-gui-test]
+[Source page][src-homer-gui-test]{: aria-label="Source page for homer-gui-test"}
 
 **Contents:** SKILL.md and 1 file in agents
 
@@ -132,7 +132,7 @@ Test a running app the way a screen reader user meets it: uiCheck reads the acce
 
 Write or fix an Inno Setup installer and its finish page.
 
-[Source page][src-homer-installer]
+[Source page][src-homer-installer]{: aria-label="Source page for homer-installer"}
 
 **Contents:** SKILL.md, 1 file in agents, and 2 reference notes
 
@@ -142,7 +142,7 @@ Write or fix an Inno Setup installer and its finish page.
 
 Build or check the one dialog, command line and Results box of a launch app such as 2htm or BatCon.
 
-[Source page][src-homer-launch-dialog]
+[Source page][src-homer-launch-dialog]{: aria-label="Source page for homer-launch-dialog"}
 
 **Contents:** SKILL.md, 1 file in agents, and 2 scripts
 
@@ -152,7 +152,7 @@ Build or check the one dialog, command line and Results box of a launch app such
 
 Bring an existing app onto the kit, or audit one that has drifted.
 
-[Source page][src-homer-migrate]
+[Source page][src-homer-migrate]{: aria-label="Source page for homer-migrate"}
 
 **Contents:** SKILL.md, 1 file in agents, and 1 reference note
 
@@ -162,7 +162,7 @@ Bring an existing app onto the kit, or audit one that has drifted.
 
 Start a new app from the kit's templates.
 
-[Source page][src-homer-new-app]
+[Source page][src-homer-new-app]{: aria-label="Source page for homer-new-app"}
 
 **Contents:** SKILL.md and 1 file in agents
 
@@ -172,17 +172,17 @@ Start a new app from the kit's templates.
 
 Write or install JAWS scripts and NVDA add-ons.
 
-[Source page][src-homer-screen-reader]
+[Source page][src-homer-screen-reader]{: aria-label="Source page for homer-screen-reader"}
 
 **Contents:** SKILL.md, 1 file in agents, and 5 reference notes
 
-**Download size:** 713 KB
+**Download size:** 714 KB
 
 ### [homer-ui][zip-homer-ui] {#homer-ui}
 
 Design dialogs, menus, keys and speech for screen reader users.
 
-[Source page][src-homer-ui]
+[Source page][src-homer-ui]{: aria-label="Source page for homer-ui"}
 
 **Contents:** SKILL.md, 1 file in agents, and 2 reference notes
 
@@ -196,7 +196,7 @@ Databases and one-page directories that gather what is worth finding in one plac
 
 Add, verify or remove a person or work in the Blind Authors, Developers, Presenters, Creators, Apps, Books or Skills directories, rebuild BlindCreations.db, or screen a newsletter issue for candidates.
 
-[Source page][src-blind-creators]
+[Source page][src-blind-creators]{: aria-label="Source page for blind-creators"}
 
 **Contents:** SKILL.md, 1 file in agents, 4 reference notes, and 10 scripts
 
@@ -206,7 +206,7 @@ Add, verify or remove a person or work in the Blind Authors, Developers, Present
 
 Build a DbDo database of any organization's convention or conference from its agenda: sessions, rooms, speakers and sponsors, linked.
 
-[Source page][src-convention-database]
+[Source page][src-convention-database]{: aria-label="Source page for convention-database"}
 
 **Contents:** SKILL.md, 1 file in agents, and 15 templates
 
@@ -216,7 +216,7 @@ Build a DbDo database of any organization's convention or conference from its ag
 
 Design or check a SQLite database the way DbDo opens it.
 
-[Source page][src-homer-db]
+[Source page][src-homer-db]{: aria-label="Source page for homer-db"}
 
 **Contents:** SKILL.md, 1 file in agents, 2 reference notes, and 3 scripts
 
@@ -226,7 +226,7 @@ Design or check a SQLite database the way DbDo opens it.
 
 Add a book library, such as Apple Books, to bookFido, or a source to any harvester.
 
-[Source page][src-homer-library-source]
+[Source page][src-homer-library-source]{: aria-label="Source page for homer-library-source"}
 
 **Contents:** SKILL.md and 1 file in agents
 
@@ -236,7 +236,7 @@ Add a book library, such as Apple Books, to bookFido, or a source to any harvest
 
 Publish a document as an accessible GitHub Page.
 
-[Source page][src-homer-page]
+[Source page][src-homer-page]{: aria-label="Source page for homer-page"}
 
 **Contents:** SKILL.md, 1 file in agents, 3 reference notes, and 2 templates
 
@@ -246,7 +246,7 @@ Publish a document as an accessible GitHub Page.
 
 Build a screen-reader-friendly directory of a podcast from its RSS feed.
 
-[Source page][src-podcast-directory]
+[Source page][src-podcast-directory]{: aria-label="Source page for podcast-directory"}
 
 **Contents:** SKILL.md, 1 file in agents, and 4 scripts
 
@@ -260,7 +260,7 @@ Writing, converting and checking documents, books, guides and spoken tutorials.
 
 Build a screen-reader-friendly help guide for a product from the publisher's own help pages.
 
-[Source page][src-app-help-guide]
+[Source page][src-app-help-guide]{: aria-label="Source page for app-help-guide"}
 
 **Contents:** SKILL.md, 1 file in agents, 3 reference notes, and 12 scripts
 
@@ -270,7 +270,7 @@ Build a screen-reader-friendly help guide for a product from the publisher's own
 
 Research and write a convention walking guide for blind white cane and guide dog users, organized by the tasks a traveler sets out to do, with a separate organizer worksheet; two 2026 Virginia conventions are its worked examples.
 
-[Source page][src-convention-walking-guide]
+[Source page][src-convention-walking-guide]{: aria-label="Source page for convention-walking-guide"}
 
 **Contents:** SKILL.md, 1 file in agents, 1 asset, and 8 reference notes
 
@@ -280,7 +280,7 @@ Research and write a convention walking guide for blind white cane and guide dog
 
 Build, audit and publish Kindle books with the kit's book tools.
 
-[Source page][src-homer-books]
+[Source page][src-homer-books]{: aria-label="Source page for homer-books"}
 
 **Contents:** SKILL.md and 1 file in agents
 
@@ -290,7 +290,7 @@ Build, audit and publish Kindle books with the kit's book tools.
 
 Convert between any two types through the kit's one Conversion: documents, tables, media and records such as contact cards and calendars.
 
-[Source page][src-homer-convert]
+[Source page][src-homer-convert]{: aria-label="Source page for homer-convert"}
 
 **Contents:** SKILL.md, 1 file in agents, 1 reference note, and 2 scripts
 
@@ -300,7 +300,7 @@ Convert between any two types through the kit's one Conversion: documents, table
 
 Write or review an app's documents at a ninth-grade reading level.
 
-[Source page][src-homer-docs]
+[Source page][src-homer-docs]{: aria-label="Source page for homer-docs"}
 
 **Contents:** SKILL.md, 1 file in agents, 1 reference note, and 2 scripts
 
@@ -310,7 +310,7 @@ Write or review an app's documents at a ninth-grade reading level.
 
 Check any document for accessibility and quality by extCheck's rules and the kit's finishing checks, and say what to fix.
 
-[Source page][src-homer-quality]
+[Source page][src-homer-quality]{: aria-label="Source page for homer-quality"}
 
 **Contents:** SKILL.md, 1 file in agents, and 2 scripts
 
@@ -320,7 +320,7 @@ Check any document for accessibility and quality by extCheck's rules and the kit
 
 Write or check the spoken walkthroughs, where a host works and a screen reader answers.
 
-[Source page][src-homer-tutorial]
+[Source page][src-homer-tutorial]{: aria-label="Source page for homer-tutorial"}
 
 **Contents:** SKILL.md, 1 file in agents, and 1 reference note
 
@@ -330,7 +330,7 @@ Write or check the spoken walkthroughs, where a host works and a screen reader a
 
 Edit machine text -- captions, transcripts, OCR output, hard-wrapped or escaped text -- into readable, faithful prose, marking doubt rather than guessing and saying where the words came from.
 
-[Source page][src-readable-text]
+[Source page][src-readable-text]{: aria-label="Source page for readable-text"}
 
 **Contents:** SKILL.md, 1 file in agents, and 2 reference notes
 
