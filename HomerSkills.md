@@ -200,7 +200,7 @@ Add, verify or remove a person or work in the Blind Authors, Developers, Present
 
 **Contents:** SKILL.md, 1 file in agents, 4 reference notes, and 10 scripts
 
-**Download size:** 48 KB
+**Download size:** 50 KB
 
 ### [convention-database][zip-convention-database] {#convention-database}
 
@@ -264,7 +264,7 @@ Build a screen-reader-friendly help guide for a product from the publisher's own
 
 **Contents:** SKILL.md, 1 file in agents, 3 reference notes, and 13 scripts
 
-**Download size:** 298 KB
+**Download size:** 299 KB
 
 ### [convention-walking-guide][zip-convention-walking-guide] {#convention-walking-guide}
 
