@@ -63,7 +63,7 @@ Every skill is free under the [MIT license][mit]. This page's own text is availa
 ## By the Numbers {#by-the-numbers}
 
 - 24 skills in 3 groups: Building Apps, 10; Data and Directories, 6; Documents, Books and Media, 8.
-- 156 files in all; 9 of the skills carry scripts that do the work, and 15 carry reference notes to read first.
+- 157 files in all; 9 of the skills carry scripts that do the work, and 15 carry reference notes to read first.
 - The skill with the most files is [app-help-guide](#app-help-guide), with 18; the longest SKILL.md is [homer-tutorial](#homer-tutorial)'s, at 3,335 words.
 - All 24 download as one zip of 1.3 MB.
 
@@ -198,9 +198,9 @@ Add, verify or remove a person or work in the Blind Authors, Developers, Present
 
 [Source page][src-blind-creators]
 
-**Contents:** SKILL.md, 1 file in agents, 4 reference notes, and 10 scripts
+**Contents:** SKILL.md, 1 file in agents, 4 reference notes, and 11 scripts
 
-**Download size:** 53 KB
+**Download size:** 61 KB
 
 ### [convention-database][zip-convention-database] {#convention-database}
 
@@ -264,7 +264,7 @@ Build a screen-reader-friendly help guide for a product from the publisher's own
 
 **Contents:** SKILL.md, 1 file in agents, 3 reference notes, and 13 scripts
 
-**Download size:** 299 KB
+**Download size:** 300 KB
 
 ### [convention-walking-guide][zip-convention-walking-guide] {#convention-walking-guide}
 
