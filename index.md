@@ -63,9 +63,9 @@ Every skill is free under the [MIT license][mit]. This page's own text is availa
 ## By the Numbers {#by-the-numbers}
 
 - 24 skills in 3 groups: Building Apps, 10; Data and Directories, 6; Documents, Books and Media, 8.
-- 157 files in all; 9 of the skills carry scripts that do the work, and 15 carry reference notes to read first.
+- 160 files in all; 9 of the skills carry scripts that do the work, and 15 carry reference notes to read first.
 - The skill with the most files is [app-help-guide](#app-help-guide), with 18; the longest SKILL.md is [homer-tutorial](#homer-tutorial)'s, at 3,335 words.
-- All 24 download as one zip of 1.3 MB.
+- All 24 download as one zip of 1.4 MB.
 
 ## Getting the Skills {#getting-the-skills}
 
@@ -218,9 +218,9 @@ Design or check a SQLite database the way DbDo opens it.
 
 [Source page][src-homer-db]{: aria-label="Source page for homer-db"}
 
-**Contents:** SKILL.md, 1 file in agents, 2 reference notes, and 3 scripts
+**Contents:** SKILL.md, 1 file in agents, 3 reference notes, and 5 scripts
 
-**Download size:** 27 KB
+**Download size:** 34 KB
 
 ### [homer-library-source][zip-homer-library-source] {#homer-library-source}
 
@@ -264,7 +264,7 @@ Build a screen-reader-friendly help guide for a product from the publisher's own
 
 **Contents:** SKILL.md, 1 file in agents, 3 reference notes, and 13 scripts
 
-**Download size:** 300 KB
+**Download size:** 308 KB
 
 ### [convention-walking-guide][zip-convention-walking-guide] {#convention-walking-guide}
 
