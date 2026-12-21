@@ -220,7 +220,7 @@ Design or check a SQLite database the way DbDo opens it.
 
 **Contents:** SKILL.md, 1 file in agents, 3 reference notes, and 5 scripts
 
-**Download size:** 34 KB
+**Download size:** 35 KB
 
 ### [homer-library-source][zip-homer-library-source] {#homer-library-source}
 
